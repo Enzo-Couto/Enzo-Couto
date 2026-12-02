@@ -19,6 +19,7 @@ These public repositories are **portfolio demonstrations** built with synthetic 
 
 - [ETL Data Quality Pipeline](https://github.com/Enzo-Couto/etl-data-quality-pipeline) — Python CSV pipeline with validation, normalization, and separate accepted/rejected outputs.
 - [Churn Retention Analytics Demo](https://github.com/Enzo-Couto/churn-retention-analytics-demo) — Python retention summary by subscription plan, using synthetic records.
+- [Retention Outreach Planner](https://github.com/Enzo-Couto/retention-outreach-planner) — dry-run automation that prioritizes a human-reviewed outreach queue while respecting contact consent.
 
 ## Technologies
 
